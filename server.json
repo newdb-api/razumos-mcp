@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.razumos/mcp",
+  "title": "RazumOS: проверка контрагентов, право, 1С",
+  "description": "Проверка контрагентов по ИНН, суды, 1С. Russian company checks, court data, 1C accounting.",
+  "version": "1.0.0",
+  "websiteUrl": "https://razumos.ru/mcp/connect",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.razumos.ru/mcp"
+    }
+  ]
+}
